@@ -8,7 +8,7 @@ Reference:
 Bong et al. (2025). “Water Isotope Model Intercomparison Project (WisoMIP): Present-day Climate.”
 Journal of Geophysical Research: Atmospheres (submitted).
 Preprint: https://doi.org/10.22541/essoar.175330911.17791287/v1
-Data portal: NASA GISS WisoMIP Archive
+Data portal: NASA GISS WisoMIP Archive (https://portal.nccs.nasa.gov/datashare/giss-publish/pub/paleoclimate/wisomip/)
 
 Repository Overview:
 
